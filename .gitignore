@@ -1,0 +1,10 @@
+*.log
+*.pcap
+*.pcapng
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+.env
+credentials*
+secrets*
