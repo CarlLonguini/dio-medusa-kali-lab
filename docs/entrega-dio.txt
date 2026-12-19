@@ -1,0 +1,3 @@
+Projeto: Auditoria de Autenticação com Kali Linux e Medusa
+Descrição: Projeto educacional de segurança ofensiva em laboratório virtual isolado. Documenta a preparação de Kali Linux e Metasploitable 2, exemplos controlados de autenticação em FTP e SMB, análise do fluxo de login do DVWA, principais riscos e medidas de mitigação. Os resultados experimentais serão incluídos após execução e coleta de evidências reais.
+Link do repositório: https://github.com/CarlLonguini/dio-medusa-kali-lab
